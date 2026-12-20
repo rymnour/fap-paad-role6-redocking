@@ -1,0 +1,1143 @@
+HEADER    HYDROLASE                               07-FEB-20   6Y0F              
+TITLE     STRUCTURE OF HUMAN FAPALPHA IN COMPLEX WITH LINAGLIPTIN               
+COMPND    MOL_ID: 1;                                                            
+COMPND   2 MOLECULE: PROLYL ENDOPEPTIDASE FAP;                                  
+COMPND   3 CHAIN: A, B, C, D;                                                   
+COMPND   4 SYNONYM: 170 KDA MELANOMA MEMBRANE-BOUND GELATINASE,DIPEPTIDYL       
+COMPND   5 PEPTIDASE FAP,FIBROBLAST ACTIVATION PROTEIN ALPHA,FAPALPHA,GELATINE  
+COMPND   6 DEGRADATION PROTEASE FAP,INTEGRAL MEMBRANE SERINE PROTEASE,POST-     
+COMPND   7 PROLINE CLEAVING ENZYME,SERINE INTEGRAL MEMBRANE PROTEASE,SIMP,      
+COMPND   8 SURFACE-EXPRESSED PROTEASE,SEPRASE;                                  
+COMPND   9 EC: 3.4.21.26,3.4.14.5,3.4.21.-;                                     
+COMPND  10 ENGINEERED: YES                                                      
+SOURCE    MOL_ID: 1;                                                            
+SOURCE   2 ORGANISM_SCIENTIFIC: HOMO SAPIENS;                                   
+SOURCE   3 ORGANISM_COMMON: HUMAN;                                              
+SOURCE   4 ORGANISM_TAXID: 9606;                                                
+SOURCE   5 GENE: FAP;                                                           
+SOURCE   6 EXPRESSION_SYSTEM: SPODOPTERA AFF. FRUGIPERDA 1 BOLD-2017;           
+SOURCE   7 EXPRESSION_SYSTEM_TAXID: 2449148                                     
+KEYWDS    FAP INHIBITOR COMPLEX DPP4 LINAGLIPTIN, HYDROLASE                     
+EXPDTA    X-RAY DIFFRACTION                                                     
+AUTHOR    H.NAR,G.SCHNAPP,P.SCHREINER                                           
+REVDAT   4   25-MAR-26 6Y0F    1       JRNL                                     
+REVDAT   3   16-OCT-24 6Y0F    1       REMARK                                   
+REVDAT   2   24-JAN-24 6Y0F    1       REMARK                                   
+REVDAT   1   17-FEB-21 6Y0F    0                                                
+JRNL        AUTH   G.SCHNAPP,Y.HOEVELS,R.A.BAKKER,P.SCHREINER,T.KLEIN,H.NAR     
+JRNL        TITL   A SINGLE SECOND SHELL AMINO ACID DETERMINES AFFINITY AND     
+JRNL        TITL 2 KINETICS OF LINAGLIPTIN BINDING TO TYPE 4 DIPEPTIDYL         
+JRNL        TITL 3 PEPTIDASE AND FIBROBLAST ACTIVATION PROTEIN.                 
+JRNL        REF    CHEMMEDCHEM                   V.  16   630 2021              
+JRNL        REFN                   ESSN 1860-7187                               
+JRNL        PMID   33030297                                                     
+JRNL        DOI    10.1002/CMDC.202000591                                       
+REMARK   2                                                                      
+REMARK   2 RESOLUTION.    2.92 ANGSTROMS.                                       
+REMARK   3                                                                      
+REMARK   3 REFINEMENT.                                                          
+REMARK   3   PROGRAM     : BUSTER 2.11.7 (17-DEC-2019)                          
+REMARK   3   AUTHORS     : BRICOGNE,BLANC,BRANDL,FLENSBURG,KELLER,              
+REMARK   3               : PACIOREK,ROVERSI,SHARFF,SMART,VONRHEIN,              
+REMARK   3               : WOMACK,MATTHEWS,TEN EYCK,TRONRUD                     
+REMARK   3                                                                      
+REMARK   3  DATA USED IN REFINEMENT.                                            
+REMARK   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 2.92                           
+REMARK   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 47.93                          
+REMARK   3   DATA CUTOFF            (SIGMA(F)) : 0.000                          
+REMARK   3   COMPLETENESS FOR RANGE        (%) : 98.0                           
+REMARK   3   NUMBER OF REFLECTIONS             : 81742                          
+REMARK   3                                                                      
+REMARK   3  FIT TO DATA USED IN REFINEMENT.                                     
+REMARK   3   CROSS-VALIDATION METHOD           : THROUGHOUT                     
+REMARK   3   FREE R VALUE TEST SET SELECTION   : RANDOM                         
+REMARK   3   R VALUE     (WORKING + TEST SET)  : 0.208                          
+REMARK   3   R VALUE            (WORKING SET)  : 0.208                          
+REMARK   3   FREE R VALUE                      : 0.243                          
+REMARK   3   FREE R VALUE TEST SET SIZE   (%)  : 0.800                          
+REMARK   3   FREE R VALUE TEST SET COUNT       : 656                            
+REMARK   3   ESTIMATED ERROR OF FREE R VALUE   : NULL                           
+REMARK   3                                                                      
+REMARK   3  FIT IN THE HIGHEST RESOLUTION BIN.                                  
+REMARK   3   TOTAL NUMBER OF BINS USED               : NULL                     
+REMARK   3   BIN RESOLUTION RANGE HIGH   (ANGSTROMS) : 2.92                     
+REMARK   3   BIN RESOLUTION RANGE LOW    (ANGSTROMS) : 2.96                     
+REMARK   3   BIN COMPLETENESS (WORKING+TEST)     (%) : 97.75                    
+REMARK   3   REFLECTIONS IN BIN (WORKING + TEST SET) : NULL                     
+REMARK   3   BIN R VALUE        (WORKING + TEST SET) : NULL                     
+REMARK   3   REFLECTIONS IN BIN        (WORKING SET) : 2537                     
+REMARK   3   BIN R VALUE               (WORKING SET) : 0.2809                   
+REMARK   3   BIN FREE R VALUE                        : 0.2656                   
+REMARK   3   BIN FREE R VALUE TEST SET SIZE      (%) : 0.70                     
+REMARK   3   BIN FREE R VALUE TEST SET COUNT         : 18                       
+REMARK   3   ESTIMATED ERROR OF BIN FREE R VALUE     : 0.000                    
+REMARK   3                                                                      
+REMARK   3  NUMBER OF NON-HYDROGEN ATOMS USED IN REFINEMENT.                    
+REMARK   3   PROTEIN ATOMS            : 23602                                   
+REMARK   3   NUCLEIC ACID ATOMS       : 0                                       
+REMARK   3   HETEROGEN ATOMS          : 475                                     
+REMARK   3   SOLVENT ATOMS            : 0                                       
+REMARK   3                                                                      
+REMARK   3  B VALUES.                                                           
+REMARK   3   FROM WILSON PLOT           (A**2) : NULL                           
+REMARK   3   MEAN B VALUE      (OVERALL, A**2) : 52.73                          
+REMARK   3   OVERALL ANISOTROPIC B VALUE.                                       
+REMARK   3    B11 (A**2) : -5.21400                                             
+REMARK   3    B22 (A**2) : -13.44370                                            
+REMARK   3    B33 (A**2) : 18.65770                                             
+REMARK   3    B12 (A**2) : 0.00000                                              
+REMARK   3    B13 (A**2) : -2.91600                                             
+REMARK   3    B23 (A**2) : 0.00000                                              
+REMARK   3                                                                      
+REMARK   3  ESTIMATED COORDINATE ERROR.                                         
+REMARK   3   ESD FROM LUZZATI PLOT                    (A) : 0.420               
+REMARK   3   DPI (BLOW EQ-10) BASED ON R VALUE        (A) : NULL                
+REMARK   3   DPI (BLOW EQ-9) BASED ON FREE R VALUE    (A) : 0.368               
+REMARK   3   DPI (CRUICKSHANK) BASED ON R VALUE       (A) : NULL                
+REMARK   3   DPI (CRUICKSHANK) BASED ON FREE R VALUE  (A) : NULL                
+REMARK   3                                                                      
+REMARK   3   REFERENCES: BLOW, D. (2002) ACTA CRYST D58, 792-797                
+REMARK   3               CRUICKSHANK, D.W.J. (1999) ACTA CRYST D55, 583-601     
+REMARK   3                                                                      
+REMARK   3 CORRELATION COEFFICIENTS.                                            
+REMARK   3   CORRELATION COEFFICIENT FO-FC      : 0.868                         
+REMARK   3   CORRELATION COEFFICIENT FO-FC FREE : 0.824                         
+REMARK   3                                                                      
+REMARK   3   NUMBER OF GEOMETRIC FUNCTION TERMS DEFINED : 15                    
+REMARK   3   TERM                          COUNT    WEIGHT   FUNCTION.          
+REMARK   3    BOND LENGTHS              : 24837  ; 2.000  ; HARMONIC            
+REMARK   3    BOND ANGLES               : 33851  ; 2.000  ; HARMONIC            
+REMARK   3    TORSION ANGLES            : 8378   ; 2.000  ; SINUSOIDAL          
+REMARK   3    TRIGONAL CARBON PLANES    : NULL   ; NULL   ; NULL                
+REMARK   3    GENERAL PLANES            : 4140   ; 5.000  ; HARMONIC            
+REMARK   3    ISOTROPIC THERMAL FACTORS : 24837  ; 10.000 ; HARMONIC            
+REMARK   3    BAD NON-BONDED CONTACTS   : NULL   ; NULL   ; NULL                
+REMARK   3    IMPROPER TORSIONS         : NULL   ; NULL   ; NULL                
+REMARK   3    PSEUDOROTATION ANGLES     : NULL   ; NULL   ; NULL                
+REMARK   3    CHIRAL IMPROPER TORSION   : 3202   ; 5.000  ; SEMIHARMONIC        
+REMARK   3    SUM OF OCCUPANCIES        : NULL   ; NULL   ; NULL                
+REMARK   3    UTILITY DISTANCES         : NULL   ; NULL   ; NULL                
+REMARK   3    UTILITY ANGLES            : NULL   ; NULL   ; NULL                
+REMARK   3    UTILITY TORSION           : NULL   ; NULL   ; NULL                
+REMARK   3    IDEAL-DIST CONTACT TERM   : 17033  ; 4.000  ; SEMIHARMONIC        
+REMARK   3                                                                      
+REMARK   3   RMS DEVIATIONS FROM IDEAL VALUES.                                  
+REMARK   3    BOND LENGTHS                       (A) : 0.007                    
+REMARK   3    BOND ANGLES                  (DEGREES) : 0.85                     
+REMARK   3    PEPTIDE OMEGA TORSION ANGLES (DEGREES) : 2.68                     
+REMARK   3    OTHER TORSION ANGLES         (DEGREES) : 17.05                    
+REMARK   3                                                                      
+REMARK   3  TLS DETAILS                                                         
+REMARK   3   NUMBER OF TLS GROUPS  : 5                                          
+REMARK   3                                                                      
+REMARK   3   TLS GROUP : 1                                                      
+REMARK   3    SELECTION: { A|* }                                                
+REMARK   3    ORIGIN FOR THE GROUP (A):   40.7084  -69.3101   93.8115           
+REMARK   3    T TENSOR                                                          
+REMARK   3     T11:   -0.1016 T22:   -0.1831                                    
+REMARK   3     T33:   -0.1562 T12:    0.0552                                    
+REMARK   3     T13:    0.0161 T23:   -0.0254                                    
+REMARK   3    L TENSOR                                                          
+REMARK   3     L11:    0.5535 L22:    1.0355                                    
+REMARK   3     L33:    2.8599 L12:    0.1005                                    
+REMARK   3     L13:    0.1320 L23:   -0.2218                                    
+REMARK   3    S TENSOR                                                          
+REMARK   3     S11:   -0.0562 S12:   -0.1782 S13:    0.0187                     
+REMARK   3     S21:    0.1220 S22:    0.0137 S23:   -0.0134                     
+REMARK   3     S31:   -0.0588 S32:   -0.0086 S33:    0.0425                     
+REMARK   3                                                                      
+REMARK   3   TLS GROUP : 2                                                      
+REMARK   3    SELECTION: { B|* }                                                
+REMARK   3    ORIGIN FOR THE GROUP (A):   32.3522  -57.3739   38.5426           
+REMARK   3    T TENSOR                                                          
+REMARK   3     T11:   -0.1160 T22:   -0.1875                                    
+REMARK   3     T33:   -0.1444 T12:    0.0281                                    
+REMARK   3     T13:    0.0272 T23:   -0.0220                                    
+REMARK   3    L TENSOR                                                          
+REMARK   3     L11:    0.7302 L22:    1.2438                                    
+REMARK   3     L33:    2.3490 L12:    0.1706                                    
+REMARK   3     L13:   -0.0153 L23:   -0.0816                                    
+REMARK   3    S TENSOR                                                          
+REMARK   3     S11:    0.0180 S12:    0.0891 S13:    0.0909                     
+REMARK   3     S21:   -0.1348 S22:    0.0509 S23:    0.0253                     
+REMARK   3     S31:   -0.0937 S32:   -0.1391 S33:   -0.0689                     
+REMARK   3                                                                      
+REMARK   3   TLS GROUP : 3                                                      
+REMARK   3    SELECTION: { C|* }                                                
+REMARK   3    ORIGIN FOR THE GROUP (A):   -6.0339   11.8672  111.7051           
+REMARK   3    T TENSOR                                                          
+REMARK   3     T11:   -0.0685 T22:   -0.1838                                    
+REMARK   3     T33:   -0.1781 T12:    0.0356                                    
+REMARK   3     T13:    0.0519 T23:   -0.0124                                    
+REMARK   3    L TENSOR                                                          
+REMARK   3     L11:    0.6734 L22:    0.9429                                    
+REMARK   3     L33:    2.6124 L12:    0.0739                                    
+REMARK   3     L13:   -0.1152 L23:    0.1642                                    
+REMARK   3    S TENSOR                                                          
+REMARK   3     S11:   -0.0353 S12:   -0.1299 S13:   -0.0123                     
+REMARK   3     S21:    0.1423 S22:    0.0175 S23:    0.0262                     
+REMARK   3     S31:    0.0281 S32:    0.0028 S33:    0.0178                     
+REMARK   3                                                                      
+REMARK   3   TLS GROUP : 4                                                      
+REMARK   3    SELECTION: { D|* }                                                
+REMARK   3    ORIGIN FOR THE GROUP (A):    1.6386   -0.0059   56.3318           
+REMARK   3    T TENSOR                                                          
+REMARK   3     T11:   -0.1294 T22:   -0.1876                                    
+REMARK   3     T33:   -0.1404 T12:   -0.0099                                    
+REMARK   3     T13:    0.0529 T23:    0.0057                                    
+REMARK   3    L TENSOR                                                          
+REMARK   3     L11:    0.7618 L22:    1.4586                                    
+REMARK   3     L33:    2.2413 L12:    0.0882                                    
+REMARK   3     L13:   -0.2021 L23:    0.4090                                    
+REMARK   3    S TENSOR                                                          
+REMARK   3     S11:   -0.0359 S12:    0.1216 S13:   -0.1147                     
+REMARK   3     S21:   -0.1985 S22:    0.0299 S23:   -0.0398                     
+REMARK   3     S31:   -0.0179 S32:    0.0670 S33:    0.0060                     
+REMARK   3                                                                      
+REMARK   3   TLS GROUP : 5                                                      
+REMARK   3    SELECTION: { X|* }                                                
+REMARK   3    ORIGIN FOR THE GROUP (A):   17.2365  -28.6645   74.2140           
+REMARK   3    T TENSOR                                                          
+REMARK   3     T11:    0.0309 T22:    0.0928                                    
+REMARK   3     T33:   -0.0040 T12:   -0.0715                                    
+REMARK   3     T13:    0.0632 T23:   -0.0931                                    
+REMARK   3    L TENSOR                                                          
+REMARK   3     L11:    0.0137 L22:    0.4988                                    
+REMARK   3     L33:    0.0644 L12:   -0.4992                                    
+REMARK   3     L13:   -0.0581 L23:   -0.0058                                    
+REMARK   3    S TENSOR                                                          
+REMARK   3     S11:   -0.0151 S12:   -0.0488 S13:    0.0061                     
+REMARK   3     S21:   -0.1151 S22:   -0.0615 S23:   -0.0057                     
+REMARK   3     S31:    0.0264 S32:   -0.0319 S33:    0.0766                     
+REMARK   3                                                                      
+REMARK   3  OTHER REFINEMENT REMARKS: NULL                                      
+REMARK   4                                                                      
+REMARK   4 6Y0F COMPLIES WITH FORMAT V. 3.30, 13-JUL-11                         
+REMARK 100                                                                      
+REMARK 100 THIS ENTRY HAS BEEN PROCESSED BY PDBE ON 07-FEB-20.                  
+REMARK 100 THE DEPOSITION ID IS D_1292106649.                                   
+REMARK 200                                                                      
+REMARK 200 EXPERIMENTAL DETAILS                                                 
+REMARK 200  EXPERIMENT TYPE                : X-RAY DIFFRACTION                  
+REMARK 200  DATE OF DATA COLLECTION        : 01-OCT-08                          
+REMARK 200  TEMPERATURE           (KELVIN) : 100                                
+REMARK 200  PH                             : 9                                  
+REMARK 200  NUMBER OF CRYSTALS USED        : 1                                  
+REMARK 200                                                                      
+REMARK 200  SYNCHROTRON              (Y/N) : Y                                  
+REMARK 200  RADIATION SOURCE               : SLS                                
+REMARK 200  BEAMLINE                       : X06SA                              
+REMARK 200  X-RAY GENERATOR MODEL          : NULL                               
+REMARK 200  MONOCHROMATIC OR LAUE    (M/L) : M                                  
+REMARK 200  WAVELENGTH OR RANGE        (A) : 1.000                              
+REMARK 200  MONOCHROMATOR                  : NULL                               
+REMARK 200  OPTICS                         : NULL                               
+REMARK 200                                                                      
+REMARK 200  DETECTOR TYPE                  : PIXEL                              
+REMARK 200  DETECTOR MANUFACTURER          : DECTRIS PILATUS3 6M                
+REMARK 200  INTENSITY-INTEGRATION SOFTWARE : XDS                                
+REMARK 200  DATA SCALING SOFTWARE          : XSCALE                             
+REMARK 200                                                                      
+REMARK 200  NUMBER OF UNIQUE REFLECTIONS   : 81742                              
+REMARK 200  RESOLUTION RANGE HIGH      (A) : 2.920                              
+REMARK 200  RESOLUTION RANGE LOW       (A) : 48.000                             
+REMARK 200  REJECTION CRITERIA  (SIGMA(I)) : NULL                               
+REMARK 200                                                                      
+REMARK 200 OVERALL.                                                             
+REMARK 200  COMPLETENESS FOR RANGE     (%) : 98.0                               
+REMARK 200  DATA REDUNDANCY                : 2.900                              
+REMARK 200  R MERGE                    (I) : NULL                               
+REMARK 200  R SYM                      (I) : 0.09800                            
+REMARK 200  <I/SIGMA(I)> FOR THE DATA SET  : 11.8000                            
+REMARK 200                                                                      
+REMARK 200 IN THE HIGHEST RESOLUTION SHELL.                                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE HIGH (A) : 2.92                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE LOW  (A) : 3.15                     
+REMARK 200  COMPLETENESS FOR SHELL     (%) : NULL                               
+REMARK 200  DATA REDUNDANCY IN SHELL       : NULL                               
+REMARK 200  R MERGE FOR SHELL          (I) : NULL                               
+REMARK 200  R SYM FOR SHELL            (I) : 0.44700                            
+REMARK 200  <I/SIGMA(I)> FOR SHELL         : NULL                               
+REMARK 200                                                                      
+REMARK 200 DIFFRACTION PROTOCOL: SINGLE WAVELENGTH                              
+REMARK 200 METHOD USED TO DETERMINE THE STRUCTURE: MOLECULAR REPLACEMENT        
+REMARK 200 SOFTWARE USED: MOLREP                                                
+REMARK 200 STARTING MODEL: 1Z68                                                 
+REMARK 200                                                                      
+REMARK 200 REMARK: NULL                                                         
+REMARK 280                                                                      
+REMARK 280 CRYSTAL                                                              
+REMARK 280 SOLVENT CONTENT, VS   (%): 58.34                                     
+REMARK 280 MATTHEWS COEFFICIENT, VM (ANGSTROMS**3/DA): 2.95                     
+REMARK 280                                                                      
+REMARK 280 CRYSTALLIZATION CONDITIONS: 35% (V/V) PEG2000MME, 0.40 M LITHIUM     
+REMARK 280  SALT, PH 9, VAPOR DIFFUSION, TEMPERATURE 293K                       
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY                                            
+REMARK 290 SYMMETRY OPERATORS FOR SPACE GROUP: P 1 21 1                         
+REMARK 290                                                                      
+REMARK 290      SYMOP   SYMMETRY                                                
+REMARK 290     NNNMMM   OPERATOR                                                
+REMARK 290       1555   X,Y,Z                                                   
+REMARK 290       2555   -X,Y+1/2,-Z                                             
+REMARK 290                                                                      
+REMARK 290     WHERE NNN -> OPERATOR NUMBER                                     
+REMARK 290           MMM -> TRANSLATION VECTOR                                  
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY TRANSFORMATIONS                            
+REMARK 290 THE FOLLOWING TRANSFORMATIONS OPERATE ON THE ATOM/HETATM             
+REMARK 290 RECORDS IN THIS ENTRY TO PRODUCE CRYSTALLOGRAPHICALLY                
+REMARK 290 RELATED MOLECULES.                                                   
+REMARK 290   SMTRY1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   2 -1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   2  0.000000  1.000000  0.000000      126.80200            
+REMARK 290   SMTRY3   2  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290                                                                      
+REMARK 290 REMARK: NULL                                                         
+REMARK 300                                                                      
+REMARK 300 BIOMOLECULE: 1, 2                                                    
+REMARK 300 SEE REMARK 350 FOR THE AUTHOR PROVIDED AND/OR PROGRAM                
+REMARK 300 GENERATED ASSEMBLY INFORMATION FOR THE STRUCTURE IN                  
+REMARK 300 THIS ENTRY. THE REMARK MAY ALSO PROVIDE INFORMATION ON               
+REMARK 300 BURIED SURFACE AREA.                                                 
+REMARK 350                                                                      
+REMARK 350 COORDINATES FOR A COMPLETE MULTIMER REPRESENTING THE KNOWN           
+REMARK 350 BIOLOGICALLY SIGNIFICANT OLIGOMERIZATION STATE OF THE                
+REMARK 350 MOLECULE CAN BE GENERATED BY APPLYING BIOMT TRANSFORMATIONS          
+REMARK 350 GIVEN BELOW.  BOTH NON-CRYSTALLOGRAPHIC AND                          
+REMARK 350 CRYSTALLOGRAPHIC OPERATIONS ARE GIVEN.                               
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 1                                                       
+REMARK 350 AUTHOR DETERMINED BIOLOGICAL UNIT: DIMERIC                           
+REMARK 350 SOFTWARE DETERMINED QUATERNARY STRUCTURE: DIMERIC                    
+REMARK 350 SOFTWARE USED: PISA                                                  
+REMARK 350 TOTAL BURIED SURFACE AREA: 8830 ANGSTROM**2                          
+REMARK 350 SURFACE AREA OF THE COMPLEX: 59890 ANGSTROM**2                       
+REMARK 350 CHANGE IN SOLVENT FREE ENERGY: 21.0 KCAL/MOL                         
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: A, B, E, F, G, H                      
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 2                                                       
+REMARK 350 AUTHOR DETERMINED BIOLOGICAL UNIT: DIMERIC                           
+REMARK 350 SOFTWARE DETERMINED QUATERNARY STRUCTURE: DIMERIC                    
+REMARK 350 SOFTWARE USED: PISA                                                  
+REMARK 350 TOTAL BURIED SURFACE AREA: 8520 ANGSTROM**2                          
+REMARK 350 SURFACE AREA OF THE COMPLEX: 60300 ANGSTROM**2                       
+REMARK 350 CHANGE IN SOLVENT FREE ENERGY: 19.0 KCAL/MOL                         
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: C, D, I, J, K, L, M                   
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 465                                                                      
+REMARK 465 MISSING RESIDUES                                                     
+REMARK 465 THE FOLLOWING RESIDUES WERE NOT LOCATED IN THE                       
+REMARK 465 EXPERIMENT. (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 465 IDENTIFIER; SSSEQ=SEQUENCE NUMBER; I=INSERTION CODE.)                
+REMARK 465                                                                      
+REMARK 465   M RES C SSSEQI                                                     
+REMARK 465     GLU A    36                                                      
+REMARK 465     GLU B    36                                                      
+REMARK 465     ASN B    37                                                      
+REMARK 465     THR B    38                                                      
+REMARK 465     GLU D    36                                                      
+REMARK 465     ASN D    37                                                      
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: CLOSE CONTACTS IN SAME ASYMMETRIC UNIT                     
+REMARK 500                                                                      
+REMARK 500 THE FOLLOWING ATOMS ARE IN CLOSE CONTACT.                            
+REMARK 500                                                                      
+REMARK 500  ATM1  RES C  SSEQI   ATM2  RES C  SSEQI           DISTANCE          
+REMARK 500   OD1  ASN A   679     O5   NAG A   805              1.69            
+REMARK 500   OD1  ASN A   679     C1   NAG A   805              2.12            
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: COVALENT BOND LENGTHS                                      
+REMARK 500                                                                      
+REMARK 500 THE STEREOCHEMICAL PARAMETERS OF THE FOLLOWING RESIDUES              
+REMARK 500 HAVE VALUES WHICH DEVIATE FROM EXPECTED VALUES BY MORE               
+REMARK 500 THAN 6*RMSD (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 500 IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                 
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT: (10X,I3,1X,2(A3,1X,A1,I4,A1,1X,A4,3X),1X,F6.3)               
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES PROTEIN: ENGH AND HUBER, 1999                        
+REMARK 500 EXPECTED VALUES NUCLEIC ACID: CLOWNEY ET AL 1996                     
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI ATM1   RES CSSEQI ATM2   DEVIATION                     
+REMARK 500    ASN A 679   CG    ASN A 679   ND2    -0.152                       
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: COVALENT BOND ANGLES                                       
+REMARK 500                                                                      
+REMARK 500 THE STEREOCHEMICAL PARAMETERS OF THE FOLLOWING RESIDUES              
+REMARK 500 HAVE VALUES WHICH DEVIATE FROM EXPECTED VALUES BY MORE               
+REMARK 500 THAN 6*RMSD (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 500 IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                 
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT: (10X,I3,1X,A3,1X,A1,I4,A1,3(1X,A4,2X),12X,F5.1)              
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES PROTEIN: ENGH AND HUBER, 1999                        
+REMARK 500 EXPECTED VALUES NUCLEIC ACID: CLOWNEY ET AL 1996                     
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI ATM1   ATM2   ATM3                                     
+REMARK 500    ASN A 679   OD1 -  CG  -  ND2 ANGL. DEV. = -17.1 DEGREES          
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: TORSION ANGLES                                             
+REMARK 500                                                                      
+REMARK 500 TORSION ANGLES OUTSIDE THE EXPECTED RAMACHANDRAN REGIONS:            
+REMARK 500 (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN IDENTIFIER;               
+REMARK 500 SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                             
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT:(10X,I3,1X,A3,1X,A1,I4,A1,4X,F7.2,3X,F7.2)                    
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES: GJ KLEYWEGT AND TA JONES (1996). PHI/PSI-           
+REMARK 500 CHOLOGY: RAMACHANDRAN REVISITED. STRUCTURE 4, 1395 - 1400            
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI        PSI       PHI                                   
+REMARK 500    PHE A  52       45.73   -100.18                                   
+REMARK 500    LEU A 121      -81.07   -117.21                                   
+REMARK 500    TRP A 122     -160.12   -108.99                                   
+REMARK 500    LYS A 191      -67.04   -133.81                                   
+REMARK 500    MET A 205      -58.13   -120.72                                   
+REMARK 500    ALA A 211       40.20   -145.23                                   
+REMARK 500    VAL A 299      -61.26   -102.15                                   
+REMARK 500    GLN A 313       33.71    -70.67                                   
+REMARK 500    LYS A 381      -83.18    -96.45                                   
+REMARK 500    GLU A 414      -55.20    -21.29                                   
+REMARK 500    TYR A 432      -71.28    -55.29                                   
+REMARK 500    ARG A 444       80.49   -153.98                                   
+REMARK 500    GLN A 449       19.87   -141.17                                   
+REMARK 500    TYR A 541      -75.18   -134.19                                   
+REMARK 500    ARG A 617       78.68   -114.43                                   
+REMARK 500    SER A 624     -105.81     61.83                                   
+REMARK 500    ALA A 648       53.49     39.44                                   
+REMARK 500    ASP A 672     -109.03   -115.63                                   
+REMARK 500    SER A 680       30.01    -95.91                                   
+REMARK 500    ASN A 704      -74.09    -81.85                                   
+REMARK 500    PHE B  52       46.13   -100.33                                   
+REMARK 500    LEU B 121      -81.89   -117.79                                   
+REMARK 500    TRP B 122     -160.34   -108.48                                   
+REMARK 500    LYS B 191      -67.26   -132.26                                   
+REMARK 500    ALA B 211       40.70   -145.23                                   
+REMARK 500    VAL B 299      -67.10    -93.91                                   
+REMARK 500    GLN B 313       28.09    -67.10                                   
+REMARK 500    LYS B 381      -82.64    -96.90                                   
+REMARK 500    GLU B 414      -56.50    -20.23                                   
+REMARK 500    GLU B 416       19.58     54.12                                   
+REMARK 500    TYR B 432      -70.27    -54.57                                   
+REMARK 500    ARG B 444       79.86   -153.43                                   
+REMARK 500    GLN B 449       18.73   -142.03                                   
+REMARK 500    ASN B 491       48.91     70.56                                   
+REMARK 500    TYR B 541      -73.87   -133.03                                   
+REMARK 500    ARG B 617       78.13   -114.62                                   
+REMARK 500    SER B 624     -110.16     64.00                                   
+REMARK 500    ALA B 648       54.57     39.27                                   
+REMARK 500    ASP B 672     -110.15   -116.73                                   
+REMARK 500    SER B 680       40.48    -98.07                                   
+REMARK 500    ASN B 704      -81.73    -80.34                                   
+REMARK 500    ASN B 733     -177.03    -63.12                                   
+REMARK 500    PHE C  52       46.31    -99.89                                   
+REMARK 500    SER C  71     -179.08    -69.51                                   
+REMARK 500    LEU C 121      -80.80   -117.15                                   
+REMARK 500    TRP C 122     -159.85   -110.25                                   
+REMARK 500    SER C 160       41.29   -101.83                                   
+REMARK 500    LYS C 191      -65.54   -132.82                                   
+REMARK 500    MET C 205      -58.77   -124.91                                   
+REMARK 500    ALA C 211       39.72   -145.11                                   
+REMARK 500                                                                      
+REMARK 500 THIS ENTRY HAS      87 RAMACHANDRAN OUTLIERS.                        
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+DBREF  6Y0F A   36   757  UNP    Q12884   SEPR_HUMAN      36    757             
+DBREF  6Y0F B   36   757  UNP    Q12884   SEPR_HUMAN      36    757             
+DBREF  6Y0F C   36   757  UNP    Q12884   SEPR_HUMAN      36    757             
+DBREF  6Y0F D   36   757  UNP    Q12884   SEPR_HUMAN      36    757             
+SEQRES   1 A  722  GLU ASN THR MET ARG ALA LEU THR LEU LYS ASP ILE LEU          
+SEQRES   2 A  722  ASN GLY THR PHE SER TYR LYS THR PHE PHE PRO ASN TRP          
+SEQRES   3 A  722  ILE SER GLY GLN GLU TYR LEU HIS GLN SER ALA ASP ASN          
+SEQRES   4 A  722  ASN ILE VAL LEU TYR ASN ILE GLU THR GLY GLN SER TYR          
+SEQRES   5 A  722  THR ILE LEU SER ASN ARG THR MET LYS SER VAL ASN ALA          
+SEQRES   6 A  722  SER ASN TYR GLY LEU SER PRO ASP ARG GLN PHE VAL TYR          
+SEQRES   7 A  722  LEU GLU SER ASP TYR SER LYS LEU TRP ARG TYR SER TYR          
+SEQRES   8 A  722  THR ALA THR TYR TYR ILE TYR ASP LEU SER ASN GLY GLU          
+SEQRES   9 A  722  PHE VAL ARG GLY ASN GLU LEU PRO ARG PRO ILE GLN TYR          
+SEQRES  10 A  722  LEU CYS TRP SER PRO VAL GLY SER LYS LEU ALA TYR VAL          
+SEQRES  11 A  722  TYR GLN ASN ASN ILE TYR LEU LYS GLN ARG PRO GLY ASP          
+SEQRES  12 A  722  PRO PRO PHE GLN ILE THR PHE ASN GLY ARG GLU ASN LYS          
+SEQRES  13 A  722  ILE PHE ASN GLY ILE PRO ASP TRP VAL TYR GLU GLU GLU          
+SEQRES  14 A  722  MET LEU ALA THR LYS TYR ALA LEU TRP TRP SER PRO ASN          
+SEQRES  15 A  722  GLY LYS PHE LEU ALA TYR ALA GLU PHE ASN ASP THR ASP          
+SEQRES  16 A  722  ILE PRO VAL ILE ALA TYR SER TYR TYR GLY ASP GLU GLN          
+SEQRES  17 A  722  TYR PRO ARG THR ILE ASN ILE PRO TYR PRO LYS ALA GLY          
+SEQRES  18 A  722  ALA LYS ASN PRO VAL VAL ARG ILE PHE ILE ILE ASP THR          
+SEQRES  19 A  722  THR TYR PRO ALA TYR VAL GLY PRO GLN GLU VAL PRO VAL          
+SEQRES  20 A  722  PRO ALA MET ILE ALA SER SER ASP TYR TYR PHE SER TRP          
+SEQRES  21 A  722  LEU THR TRP VAL THR ASP GLU ARG VAL CYS LEU GLN TRP          
+SEQRES  22 A  722  LEU LYS ARG VAL GLN ASN VAL SER VAL LEU SER ILE CYS          
+SEQRES  23 A  722  ASP PHE ARG GLU ASP TRP GLN THR TRP ASP CYS PRO LYS          
+SEQRES  24 A  722  THR GLN GLU HIS ILE GLU GLU SER ARG THR GLY TRP ALA          
+SEQRES  25 A  722  GLY GLY PHE PHE VAL SER THR PRO VAL PHE SER TYR ASP          
+SEQRES  26 A  722  ALA ILE SER TYR TYR LYS ILE PHE SER ASP LYS ASP GLY          
+SEQRES  27 A  722  TYR LYS HIS ILE HIS TYR ILE LYS ASP THR VAL GLU ASN          
+SEQRES  28 A  722  ALA ILE GLN ILE THR SER GLY LYS TRP GLU ALA ILE ASN          
+SEQRES  29 A  722  ILE PHE ARG VAL THR GLN ASP SER LEU PHE TYR SER SER          
+SEQRES  30 A  722  ASN GLU PHE GLU GLU TYR PRO GLY ARG ARG ASN ILE TYR          
+SEQRES  31 A  722  ARG ILE SER ILE GLY SER TYR PRO PRO SER LYS LYS CYS          
+SEQRES  32 A  722  VAL THR CYS HIS LEU ARG LYS GLU ARG CYS GLN TYR TYR          
+SEQRES  33 A  722  THR ALA SER PHE SER ASP TYR ALA LYS TYR TYR ALA LEU          
+SEQRES  34 A  722  VAL CYS TYR GLY PRO GLY ILE PRO ILE SER THR LEU HIS          
+SEQRES  35 A  722  ASP GLY ARG THR ASP GLN GLU ILE LYS ILE LEU GLU GLU          
+SEQRES  36 A  722  ASN LYS GLU LEU GLU ASN ALA LEU LYS ASN ILE GLN LEU          
+SEQRES  37 A  722  PRO LYS GLU GLU ILE LYS LYS LEU GLU VAL ASP GLU ILE          
+SEQRES  38 A  722  THR LEU TRP TYR LYS MET ILE LEU PRO PRO GLN PHE ASP          
+SEQRES  39 A  722  ARG SER LYS LYS TYR PRO LEU LEU ILE GLN VAL TYR GLY          
+SEQRES  40 A  722  GLY PRO CYS SER GLN SER VAL ARG SER VAL PHE ALA VAL          
+SEQRES  41 A  722  ASN TRP ILE SER TYR LEU ALA SER LYS GLU GLY MET VAL          
+SEQRES  42 A  722  ILE ALA LEU VAL ASP GLY ARG GLY THR ALA PHE GLN GLY          
+SEQRES  43 A  722  ASP LYS LEU LEU TYR ALA VAL TYR ARG LYS LEU GLY VAL          
+SEQRES  44 A  722  TYR GLU VAL GLU ASP GLN ILE THR ALA VAL ARG LYS PHE          
+SEQRES  45 A  722  ILE GLU MET GLY PHE ILE ASP GLU LYS ARG ILE ALA ILE          
+SEQRES  46 A  722  TRP GLY TRP SER TYR GLY GLY TYR VAL SER SER LEU ALA          
+SEQRES  47 A  722  LEU ALA SER GLY THR GLY LEU PHE LYS CYS GLY ILE ALA          
+SEQRES  48 A  722  VAL ALA PRO VAL SER SER TRP GLU TYR TYR ALA SER VAL          
+SEQRES  49 A  722  TYR THR GLU ARG PHE MET GLY LEU PRO THR LYS ASP ASP          
+SEQRES  50 A  722  ASN LEU GLU HIS TYR LYS ASN SER THR VAL MET ALA ARG          
+SEQRES  51 A  722  ALA GLU TYR PHE ARG ASN VAL ASP TYR LEU LEU ILE HIS          
+SEQRES  52 A  722  GLY THR ALA ASP ASP ASN VAL HIS PHE GLN ASN SER ALA          
+SEQRES  53 A  722  GLN ILE ALA LYS ALA LEU VAL ASN ALA GLN VAL ASP PHE          
+SEQRES  54 A  722  GLN ALA MET TRP TYR SER ASP GLN ASN HIS GLY LEU SER          
+SEQRES  55 A  722  GLY LEU SER THR ASN HIS LEU TYR THR HIS MET THR HIS          
+SEQRES  56 A  722  PHE LEU LYS GLN CYS PHE SER                                  
+SEQRES   1 B  722  GLU ASN THR MET ARG ALA LEU THR LEU LYS ASP ILE LEU          
+SEQRES   2 B  722  ASN GLY THR PHE SER TYR LYS THR PHE PHE PRO ASN TRP          
+SEQRES   3 B  722  ILE SER GLY GLN GLU TYR LEU HIS GLN SER ALA ASP ASN          
+SEQRES   4 B  722  ASN ILE VAL LEU TYR ASN ILE GLU THR GLY GLN SER TYR          
+SEQRES   5 B  722  THR ILE LEU SER ASN ARG THR MET LYS SER VAL ASN ALA          
+SEQRES   6 B  722  SER ASN TYR GLY LEU SER PRO ASP ARG GLN PHE VAL TYR          
+SEQRES   7 B  722  LEU GLU SER ASP TYR SER LYS LEU TRP ARG TYR SER TYR          
+SEQRES   8 B  722  THR ALA THR TYR TYR ILE TYR ASP LEU SER ASN GLY GLU          
+SEQRES   9 B  722  PHE VAL ARG GLY ASN GLU LEU PRO ARG PRO ILE GLN TYR          
+SEQRES  10 B  722  LEU CYS TRP SER PRO VAL GLY SER LYS LEU ALA TYR VAL          
+SEQRES  11 B  722  TYR GLN ASN ASN ILE TYR LEU LYS GLN ARG PRO GLY ASP          
+SEQRES  12 B  722  PRO PRO PHE GLN ILE THR PHE ASN GLY ARG GLU ASN LYS          
+SEQRES  13 B  722  ILE PHE ASN GLY ILE PRO ASP TRP VAL TYR GLU GLU GLU          
+SEQRES  14 B  722  MET LEU ALA THR LYS TYR ALA LEU TRP TRP SER PRO ASN          
+SEQRES  15 B  722  GLY LYS PHE LEU ALA TYR ALA GLU PHE ASN ASP THR ASP          
+SEQRES  16 B  722  ILE PRO VAL ILE ALA TYR SER TYR TYR GLY ASP GLU GLN          
+SEQRES  17 B  722  TYR PRO ARG THR ILE ASN ILE PRO TYR PRO LYS ALA GLY          
+SEQRES  18 B  722  ALA LYS ASN PRO VAL VAL ARG ILE PHE ILE ILE ASP THR          
+SEQRES  19 B  722  THR TYR PRO ALA TYR VAL GLY PRO GLN GLU VAL PRO VAL          
+SEQRES  20 B  722  PRO ALA MET ILE ALA SER SER ASP TYR TYR PHE SER TRP          
+SEQRES  21 B  722  LEU THR TRP VAL THR ASP GLU ARG VAL CYS LEU GLN TRP          
+SEQRES  22 B  722  LEU LYS ARG VAL GLN ASN VAL SER VAL LEU SER ILE CYS          
+SEQRES  23 B  722  ASP PHE ARG GLU ASP TRP GLN THR TRP ASP CYS PRO LYS          
+SEQRES  24 B  722  THR GLN GLU HIS ILE GLU GLU SER ARG THR GLY TRP ALA          
+SEQRES  25 B  722  GLY GLY PHE PHE VAL SER THR PRO VAL PHE SER TYR ASP          
+SEQRES  26 B  722  ALA ILE SER TYR TYR LYS ILE PHE SER ASP LYS ASP GLY          
+SEQRES  27 B  722  TYR LYS HIS ILE HIS TYR ILE LYS ASP THR VAL GLU ASN          
+SEQRES  28 B  722  ALA ILE GLN ILE THR SER GLY LYS TRP GLU ALA ILE ASN          
+SEQRES  29 B  722  ILE PHE ARG VAL THR GLN ASP SER LEU PHE TYR SER SER          
+SEQRES  30 B  722  ASN GLU PHE GLU GLU TYR PRO GLY ARG ARG ASN ILE TYR          
+SEQRES  31 B  722  ARG ILE SER ILE GLY SER TYR PRO PRO SER LYS LYS CYS          
+SEQRES  32 B  722  VAL THR CYS HIS LEU ARG LYS GLU ARG CYS GLN TYR TYR          
+SEQRES  33 B  722  THR ALA SER PHE SER ASP TYR ALA LYS TYR TYR ALA LEU          
+SEQRES  34 B  722  VAL CYS TYR GLY PRO GLY ILE PRO ILE SER THR LEU HIS          
+SEQRES  35 B  722  ASP GLY ARG THR ASP GLN GLU ILE LYS ILE LEU GLU GLU          
+SEQRES  36 B  722  ASN LYS GLU LEU GLU ASN ALA LEU LYS ASN ILE GLN LEU          
+SEQRES  37 B  722  PRO LYS GLU GLU ILE LYS LYS LEU GLU VAL ASP GLU ILE          
+SEQRES  38 B  722  THR LEU TRP TYR LYS MET ILE LEU PRO PRO GLN PHE ASP          
+SEQRES  39 B  722  ARG SER LYS LYS TYR PRO LEU LEU ILE GLN VAL TYR GLY          
+SEQRES  40 B  722  GLY PRO CYS SER GLN SER VAL ARG SER VAL PHE ALA VAL          
+SEQRES  41 B  722  ASN TRP ILE SER TYR LEU ALA SER LYS GLU GLY MET VAL          
+SEQRES  42 B  722  ILE ALA LEU VAL ASP GLY ARG GLY THR ALA PHE GLN GLY          
+SEQRES  43 B  722  ASP LYS LEU LEU TYR ALA VAL TYR ARG LYS LEU GLY VAL          
+SEQRES  44 B  722  TYR GLU VAL GLU ASP GLN ILE THR ALA VAL ARG LYS PHE          
+SEQRES  45 B  722  ILE GLU MET GLY PHE ILE ASP GLU LYS ARG ILE ALA ILE          
+SEQRES  46 B  722  TRP GLY TRP SER TYR GLY GLY TYR VAL SER SER LEU ALA          
+SEQRES  47 B  722  LEU ALA SER GLY THR GLY LEU PHE LYS CYS GLY ILE ALA          
+SEQRES  48 B  722  VAL ALA PRO VAL SER SER TRP GLU TYR TYR ALA SER VAL          
+SEQRES  49 B  722  TYR THR GLU ARG PHE MET GLY LEU PRO THR LYS ASP ASP          
+SEQRES  50 B  722  ASN LEU GLU HIS TYR LYS ASN SER THR VAL MET ALA ARG          
+SEQRES  51 B  722  ALA GLU TYR PHE ARG ASN VAL ASP TYR LEU LEU ILE HIS          
+SEQRES  52 B  722  GLY THR ALA ASP ASP ASN VAL HIS PHE GLN ASN SER ALA          
+SEQRES  53 B  722  GLN ILE ALA LYS ALA LEU VAL ASN ALA GLN VAL ASP PHE          
+SEQRES  54 B  722  GLN ALA MET TRP TYR SER ASP GLN ASN HIS GLY LEU SER          
+SEQRES  55 B  722  GLY LEU SER THR ASN HIS LEU TYR THR HIS MET THR HIS          
+SEQRES  56 B  722  PHE LEU LYS GLN CYS PHE SER                                  
+SEQRES   1 C  722  GLU ASN THR MET ARG ALA LEU THR LEU LYS ASP ILE LEU          
+SEQRES   2 C  722  ASN GLY THR PHE SER TYR LYS THR PHE PHE PRO ASN TRP          
+SEQRES   3 C  722  ILE SER GLY GLN GLU TYR LEU HIS GLN SER ALA ASP ASN          
+SEQRES   4 C  722  ASN ILE VAL LEU TYR ASN ILE GLU THR GLY GLN SER TYR          
+SEQRES   5 C  722  THR ILE LEU SER ASN ARG THR MET LYS SER VAL ASN ALA          
+SEQRES   6 C  722  SER ASN TYR GLY LEU SER PRO ASP ARG GLN PHE VAL TYR          
+SEQRES   7 C  722  LEU GLU SER ASP TYR SER LYS LEU TRP ARG TYR SER TYR          
+SEQRES   8 C  722  THR ALA THR TYR TYR ILE TYR ASP LEU SER ASN GLY GLU          
+SEQRES   9 C  722  PHE VAL ARG GLY ASN GLU LEU PRO ARG PRO ILE GLN TYR          
+SEQRES  10 C  722  LEU CYS TRP SER PRO VAL GLY SER LYS LEU ALA TYR VAL          
+SEQRES  11 C  722  TYR GLN ASN ASN ILE TYR LEU LYS GLN ARG PRO GLY ASP          
+SEQRES  12 C  722  PRO PRO PHE GLN ILE THR PHE ASN GLY ARG GLU ASN LYS          
+SEQRES  13 C  722  ILE PHE ASN GLY ILE PRO ASP TRP VAL TYR GLU GLU GLU          
+SEQRES  14 C  722  MET LEU ALA THR LYS TYR ALA LEU TRP TRP SER PRO ASN          
+SEQRES  15 C  722  GLY LYS PHE LEU ALA TYR ALA GLU PHE ASN ASP THR ASP          
+SEQRES  16 C  722  ILE PRO VAL ILE ALA TYR SER TYR TYR GLY ASP GLU GLN          
+SEQRES  17 C  722  TYR PRO ARG THR ILE ASN ILE PRO TYR PRO LYS ALA GLY          
+SEQRES  18 C  722  ALA LYS ASN PRO VAL VAL ARG ILE PHE ILE ILE ASP THR          
+SEQRES  19 C  722  THR TYR PRO ALA TYR VAL GLY PRO GLN GLU VAL PRO VAL          
+SEQRES  20 C  722  PRO ALA MET ILE ALA SER SER ASP TYR TYR PHE SER TRP          
+SEQRES  21 C  722  LEU THR TRP VAL THR ASP GLU ARG VAL CYS LEU GLN TRP          
+SEQRES  22 C  722  LEU LYS ARG VAL GLN ASN VAL SER VAL LEU SER ILE CYS          
+SEQRES  23 C  722  ASP PHE ARG GLU ASP TRP GLN THR TRP ASP CYS PRO LYS          
+SEQRES  24 C  722  THR GLN GLU HIS ILE GLU GLU SER ARG THR GLY TRP ALA          
+SEQRES  25 C  722  GLY GLY PHE PHE VAL SER THR PRO VAL PHE SER TYR ASP          
+SEQRES  26 C  722  ALA ILE SER TYR TYR LYS ILE PHE SER ASP LYS ASP GLY          
+SEQRES  27 C  722  TYR LYS HIS ILE HIS TYR ILE LYS ASP THR VAL GLU ASN          
+SEQRES  28 C  722  ALA ILE GLN ILE THR SER GLY LYS TRP GLU ALA ILE ASN          
+SEQRES  29 C  722  ILE PHE ARG VAL THR GLN ASP SER LEU PHE TYR SER SER          
+SEQRES  30 C  722  ASN GLU PHE GLU GLU TYR PRO GLY ARG ARG ASN ILE TYR          
+SEQRES  31 C  722  ARG ILE SER ILE GLY SER TYR PRO PRO SER LYS LYS CYS          
+SEQRES  32 C  722  VAL THR CYS HIS LEU ARG LYS GLU ARG CYS GLN TYR TYR          
+SEQRES  33 C  722  THR ALA SER PHE SER ASP TYR ALA LYS TYR TYR ALA LEU          
+SEQRES  34 C  722  VAL CYS TYR GLY PRO GLY ILE PRO ILE SER THR LEU HIS          
+SEQRES  35 C  722  ASP GLY ARG THR ASP GLN GLU ILE LYS ILE LEU GLU GLU          
+SEQRES  36 C  722  ASN LYS GLU LEU GLU ASN ALA LEU LYS ASN ILE GLN LEU          
+SEQRES  37 C  722  PRO LYS GLU GLU ILE LYS LYS LEU GLU VAL ASP GLU ILE          
+SEQRES  38 C  722  THR LEU TRP TYR LYS MET ILE LEU PRO PRO GLN PHE ASP          
+SEQRES  39 C  722  ARG SER LYS LYS TYR PRO LEU LEU ILE GLN VAL TYR GLY          
+SEQRES  40 C  722  GLY PRO CYS SER GLN SER VAL ARG SER VAL PHE ALA VAL          
+SEQRES  41 C  722  ASN TRP ILE SER TYR LEU ALA SER LYS GLU GLY MET VAL          
+SEQRES  42 C  722  ILE ALA LEU VAL ASP GLY ARG GLY THR ALA PHE GLN GLY          
+SEQRES  43 C  722  ASP LYS LEU LEU TYR ALA VAL TYR ARG LYS LEU GLY VAL          
+SEQRES  44 C  722  TYR GLU VAL GLU ASP GLN ILE THR ALA VAL ARG LYS PHE          
+SEQRES  45 C  722  ILE GLU MET GLY PHE ILE ASP GLU LYS ARG ILE ALA ILE          
+SEQRES  46 C  722  TRP GLY TRP SER TYR GLY GLY TYR VAL SER SER LEU ALA          
+SEQRES  47 C  722  LEU ALA SER GLY THR GLY LEU PHE LYS CYS GLY ILE ALA          
+SEQRES  48 C  722  VAL ALA PRO VAL SER SER TRP GLU TYR TYR ALA SER VAL          
+SEQRES  49 C  722  TYR THR GLU ARG PHE MET GLY LEU PRO THR LYS ASP ASP          
+SEQRES  50 C  722  ASN LEU GLU HIS TYR LYS ASN SER THR VAL MET ALA ARG          
+SEQRES  51 C  722  ALA GLU TYR PHE ARG ASN VAL ASP TYR LEU LEU ILE HIS          
+SEQRES  52 C  722  GLY THR ALA ASP ASP ASN VAL HIS PHE GLN ASN SER ALA          
+SEQRES  53 C  722  GLN ILE ALA LYS ALA LEU VAL ASN ALA GLN VAL ASP PHE          
+SEQRES  54 C  722  GLN ALA MET TRP TYR SER ASP GLN ASN HIS GLY LEU SER          
+SEQRES  55 C  722  GLY LEU SER THR ASN HIS LEU TYR THR HIS MET THR HIS          
+SEQRES  56 C  722  PHE LEU LYS GLN CYS PHE SER                                  
+SEQRES   1 D  722  GLU ASN THR MET ARG ALA LEU THR LEU LYS ASP ILE LEU          
+SEQRES   2 D  722  ASN GLY THR PHE SER TYR LYS THR PHE PHE PRO ASN TRP          
+SEQRES   3 D  722  ILE SER GLY GLN GLU TYR LEU HIS GLN SER ALA ASP ASN          
+SEQRES   4 D  722  ASN ILE VAL LEU TYR ASN ILE GLU THR GLY GLN SER TYR          
+SEQRES   5 D  722  THR ILE LEU SER ASN ARG THR MET LYS SER VAL ASN ALA          
+SEQRES   6 D  722  SER ASN TYR GLY LEU SER PRO ASP ARG GLN PHE VAL TYR          
+SEQRES   7 D  722  LEU GLU SER ASP TYR SER LYS LEU TRP ARG TYR SER TYR          
+SEQRES   8 D  722  THR ALA THR TYR TYR ILE TYR ASP LEU SER ASN GLY GLU          
+SEQRES   9 D  722  PHE VAL ARG GLY ASN GLU LEU PRO ARG PRO ILE GLN TYR          
+SEQRES  10 D  722  LEU CYS TRP SER PRO VAL GLY SER LYS LEU ALA TYR VAL          
+SEQRES  11 D  722  TYR GLN ASN ASN ILE TYR LEU LYS GLN ARG PRO GLY ASP          
+SEQRES  12 D  722  PRO PRO PHE GLN ILE THR PHE ASN GLY ARG GLU ASN LYS          
+SEQRES  13 D  722  ILE PHE ASN GLY ILE PRO ASP TRP VAL TYR GLU GLU GLU          
+SEQRES  14 D  722  MET LEU ALA THR LYS TYR ALA LEU TRP TRP SER PRO ASN          
+SEQRES  15 D  722  GLY LYS PHE LEU ALA TYR ALA GLU PHE ASN ASP THR ASP          
+SEQRES  16 D  722  ILE PRO VAL ILE ALA TYR SER TYR TYR GLY ASP GLU GLN          
+SEQRES  17 D  722  TYR PRO ARG THR ILE ASN ILE PRO TYR PRO LYS ALA GLY          
+SEQRES  18 D  722  ALA LYS ASN PRO VAL VAL ARG ILE PHE ILE ILE ASP THR          
+SEQRES  19 D  722  THR TYR PRO ALA TYR VAL GLY PRO GLN GLU VAL PRO VAL          
+SEQRES  20 D  722  PRO ALA MET ILE ALA SER SER ASP TYR TYR PHE SER TRP          
+SEQRES  21 D  722  LEU THR TRP VAL THR ASP GLU ARG VAL CYS LEU GLN TRP          
+SEQRES  22 D  722  LEU LYS ARG VAL GLN ASN VAL SER VAL LEU SER ILE CYS          
+SEQRES  23 D  722  ASP PHE ARG GLU ASP TRP GLN THR TRP ASP CYS PRO LYS          
+SEQRES  24 D  722  THR GLN GLU HIS ILE GLU GLU SER ARG THR GLY TRP ALA          
+SEQRES  25 D  722  GLY GLY PHE PHE VAL SER THR PRO VAL PHE SER TYR ASP          
+SEQRES  26 D  722  ALA ILE SER TYR TYR LYS ILE PHE SER ASP LYS ASP GLY          
+SEQRES  27 D  722  TYR LYS HIS ILE HIS TYR ILE LYS ASP THR VAL GLU ASN          
+SEQRES  28 D  722  ALA ILE GLN ILE THR SER GLY LYS TRP GLU ALA ILE ASN          
+SEQRES  29 D  722  ILE PHE ARG VAL THR GLN ASP SER LEU PHE TYR SER SER          
+SEQRES  30 D  722  ASN GLU PHE GLU GLU TYR PRO GLY ARG ARG ASN ILE TYR          
+SEQRES  31 D  722  ARG ILE SER ILE GLY SER TYR PRO PRO SER LYS LYS CYS          
+SEQRES  32 D  722  VAL THR CYS HIS LEU ARG LYS GLU ARG CYS GLN TYR TYR          
+SEQRES  33 D  722  THR ALA SER PHE SER ASP TYR ALA LYS TYR TYR ALA LEU          
+SEQRES  34 D  722  VAL CYS TYR GLY PRO GLY ILE PRO ILE SER THR LEU HIS          
+SEQRES  35 D  722  ASP GLY ARG THR ASP GLN GLU ILE LYS ILE LEU GLU GLU          
+SEQRES  36 D  722  ASN LYS GLU LEU GLU ASN ALA LEU LYS ASN ILE GLN LEU          
+SEQRES  37 D  722  PRO LYS GLU GLU ILE LYS LYS LEU GLU VAL ASP GLU ILE          
+SEQRES  38 D  722  THR LEU TRP TYR LYS MET ILE LEU PRO PRO GLN PHE ASP          
+SEQRES  39 D  722  ARG SER LYS LYS TYR PRO LEU LEU ILE GLN VAL TYR GLY          
+SEQRES  40 D  722  GLY PRO CYS SER GLN SER VAL ARG SER VAL PHE ALA VAL          
+SEQRES  41 D  722  ASN TRP ILE SER TYR LEU ALA SER LYS GLU GLY MET VAL          
+SEQRES  42 D  722  ILE ALA LEU VAL ASP GLY ARG GLY THR ALA PHE GLN GLY          
+SEQRES  43 D  722  ASP LYS LEU LEU TYR ALA VAL TYR ARG LYS LEU GLY VAL          
+SEQRES  44 D  722  TYR GLU VAL GLU ASP GLN ILE THR ALA VAL ARG LYS PHE          
+SEQRES  45 D  722  ILE GLU MET GLY PHE ILE ASP GLU LYS ARG ILE ALA ILE          
+SEQRES  46 D  722  TRP GLY TRP SER TYR GLY GLY TYR VAL SER SER LEU ALA          
+SEQRES  47 D  722  LEU ALA SER GLY THR GLY LEU PHE LYS CYS GLY ILE ALA          
+SEQRES  48 D  722  VAL ALA PRO VAL SER SER TRP GLU TYR TYR ALA SER VAL          
+SEQRES  49 D  722  TYR THR GLU ARG PHE MET GLY LEU PRO THR LYS ASP ASP          
+SEQRES  50 D  722  ASN LEU GLU HIS TYR LYS ASN SER THR VAL MET ALA ARG          
+SEQRES  51 D  722  ALA GLU TYR PHE ARG ASN VAL ASP TYR LEU LEU ILE HIS          
+SEQRES  52 D  722  GLY THR ALA ASP ASP ASN VAL HIS PHE GLN ASN SER ALA          
+SEQRES  53 D  722  GLN ILE ALA LYS ALA LEU VAL ASN ALA GLN VAL ASP PHE          
+SEQRES  54 D  722  GLN ALA MET TRP TYR SER ASP GLN ASN HIS GLY LEU SER          
+SEQRES  55 D  722  GLY LEU SER THR ASN HIS LEU TYR THR HIS MET THR HIS          
+SEQRES  56 D  722  PHE LEU LYS GLN CYS PHE SER                                  
+HET    NAG  E   1      14                                                       
+HET    NAG  E   2      14                                                       
+HET    NAG  F   1      14                                                       
+HET    NAG  F   2      14                                                       
+HET    BMA  F   3      11                                                       
+HET    NAG  G   1      14                                                       
+HET    NAG  G   2      14                                                       
+HET    NAG  H   1      14                                                       
+HET    NAG  H   2      14                                                       
+HET    NAG  I   1      14                                                       
+HET    NAG  I   2      14                                                       
+HET    NAG  J   1      14                                                       
+HET    NAG  J   2      14                                                       
+HET    NAG  K   1      14                                                       
+HET    FUC  K   2      10                                                       
+HET    NAG  L   1      14                                                       
+HET    FUC  L   2      10                                                       
+HET    NAG  M   1      14                                                       
+HET    FUC  M   2      10                                                       
+HET    NAG  A 803      14                                                       
+HET    NAG  A 804      14                                                       
+HET    NAG  A 805      14                                                       
+HET    356  A 806      35                                                       
+HET    NAG  B 804      14                                                       
+HET    356  B 809      35                                                       
+HET    NAG  C 805      14                                                       
+HET    356  C 806      35                                                       
+HET    NAG  D 801      14                                                       
+HET    356  D 808      35                                                       
+HETNAM     NAG 2-ACETAMIDO-2-DEOXY-BETA-D-GLUCOPYRANOSE                         
+HETNAM     BMA BETA-D-MANNOPYRANOSE                                             
+HETNAM     FUC ALPHA-L-FUCOPYRANOSE                                             
+HETNAM     356 8-[(3R)-3-AMINOPIPERIDIN-1-YL]-7-BUT-2-YN-1-YL-3-                
+HETNAM   2 356  METHYL-1-[(4-METHYLQUINAZOLIN-2-YL)METHYL]-3,7-                 
+HETNAM   3 356  DIHYDRO-1H-PURINE-2,6-D IONE                                    
+HETSYN     NAG N-ACETYL-BETA-D-GLUCOSAMINE; 2-ACETAMIDO-2-DEOXY-BETA-           
+HETSYN   2 NAG  D-GLUCOSE; 2-ACETAMIDO-2-DEOXY-D-GLUCOSE; 2-ACETAMIDO-          
+HETSYN   3 NAG  2-DEOXY-GLUCOSE; N-ACETYL-D-GLUCOSAMINE                         
+HETSYN     BMA BETA-D-MANNOSE; D-MANNOSE; MANNOSE                               
+HETSYN     FUC ALPHA-L-FUCOSE; 6-DEOXY-ALPHA-L-GALACTOPYRANOSE; L-              
+HETSYN   2 FUC  FUCOSE; FUCOSE                                                  
+HETSYN     356 LINAGLIPTIN                                                      
+FORMUL   5  NAG    21(C8 H15 N O6)                                              
+FORMUL   6  BMA    C6 H12 O6                                                    
+FORMUL  11  FUC    3(C6 H12 O5)                                                 
+FORMUL  17  356    4(C25 H28 N8 O2)                                             
+HELIX    1   1 THR A   43  GLY A   50  1                                   8
+HELIX    2   2 SER A   91  VAL A   98  1                                   8
+HELIX    3   3 ASP A  198  MET A  205  1                                   8
+HELIX    4   4 PRO A  283  SER A  288  1                                   6
+HELIX    5   5 PRO A  333  THR A  335  1                                   3
+HELIX    6   6 GLU A  414  TYR A  418  1                                   5
+HELIX    7   7 ASP A  457  ALA A  459  1                                   3
+HELIX    8   8 ASN A  491  ILE A  501  1                                  11
+HELIX    9   9 ASN A  556  LYS A  564  1                                   9
+HELIX   10  10 GLY A  581  TYR A  589  1                                   9
+HELIX   11  11 VAL A  594  GLU A  609  1                                  16
+HELIX   12  12 SER A  624  ALA A  635  1                                  12
+HELIX   13  13 SER A  652  MET A  665  1                                  14
+HELIX   14  14 ASN A  673  SER A  680  1                                   8
+HELIX   15  15 VAL A  682  ARG A  690  1                                   9
+HELIX   16  16 PHE A  707  ALA A  720  1                                  14
+HELIX   17  17 GLY A  738  PHE A  756  1                                  19
+HELIX   18  18 THR B   43  ASN B   49  1                                   7
+HELIX   19  19 SER B   91  VAL B   98  1                                   8
+HELIX   20  20 ASP B  198  MET B  205  1                                   8
+HELIX   21  21 PRO B  283  SER B  288  1                                   6
+HELIX   22  22 PRO B  333  THR B  335  1                                   3
+HELIX   23  23 GLU B  414  TYR B  418  1                                   5
+HELIX   24  24 ASP B  457  ALA B  459  1                                   3
+HELIX   25  25 ASN B  491  ILE B  501  1                                  11
+HELIX   26  26 ASN B  556  LYS B  564  1                                   9
+HELIX   27  27 GLY B  581  TYR B  589  1                                   9
+HELIX   28  28 VAL B  594  GLU B  609  1                                  16
+HELIX   29  29 SER B  624  ALA B  635  1                                  12
+HELIX   30  30 SER B  652  MET B  665  1                                  14
+HELIX   31  31 ASN B  673  SER B  680  1                                   8
+HELIX   32  32 VAL B  682  ARG B  690  1                                   9
+HELIX   33  33 PHE B  707  ALA B  720  1                                  14
+HELIX   34  34 GLY B  738  PHE B  756  1                                  19
+HELIX   35  35 THR C   43  GLY C   50  1                                   8
+HELIX   36  36 SER C   91  VAL C   98  1                                   8
+HELIX   37  37 ASP C  198  MET C  205  1                                   8
+HELIX   38  38 PRO C  333  THR C  335  1                                   3
+HELIX   39  39 GLU C  414  TYR C  418  1                                   5
+HELIX   40  40 ASP C  457  ALA C  459  1                                   3
+HELIX   41  41 ASN C  491  ILE C  501  1                                  11
+HELIX   42  42 ASN C  556  LYS C  564  1                                   9
+HELIX   43  43 GLY C  581  TYR C  589  1                                   9
+HELIX   44  44 VAL C  594  GLU C  609  1                                  16
+HELIX   45  45 SER C  624  ALA C  635  1                                  12
+HELIX   46  46 ALA C  657  GLY C  666  1                                  10
+HELIX   47  47 ASN C  673  SER C  680  1                                   8
+HELIX   48  48 VAL C  682  ARG C  690  1                                   9
+HELIX   49  49 PHE C  707  ALA C  720  1                                  14
+HELIX   50  50 GLY C  738  PHE C  756  1                                  19
+HELIX   51  51 THR D   43  ASN D   49  1                                   7
+HELIX   52  52 SER D   91  VAL D   98  1                                   8
+HELIX   53  53 ASP D  198  MET D  205  1                                   8
+HELIX   54  54 PRO D  283  SER D  288  1                                   6
+HELIX   55  55 PRO D  333  THR D  335  1                                   3
+HELIX   56  56 GLU D  414  TYR D  418  1                                   5
+HELIX   57  57 ASP D  457  ALA D  459  1                                   3
+HELIX   58  58 ASN D  491  ILE D  501  1                                  11
+HELIX   59  59 ASN D  556  LYS D  564  1                                   9
+HELIX   60  60 GLY D  581  TYR D  589  1                                   9
+HELIX   61  61 VAL D  594  GLU D  609  1                                  16
+HELIX   62  62 SER D  624  ALA D  635  1                                  12
+HELIX   63  63 SER D  652  GLY D  666  1                                  15
+HELIX   64  64 ASN D  673  SER D  680  1                                   8
+HELIX   65  65 VAL D  682  ARG D  690  1                                   9
+HELIX   66  66 PHE D  707  ALA D  720  1                                  14
+HELIX   67  67 GLY D  738  PHE D  756  1                                  19
+SHEET    1   1 1 ASN A  60  TRP A  61  0
+SHEET    2   2 1 GLU A  66  GLN A  70  0
+SHEET    3   3 1 ILE A  76  ASN A  80  0
+SHEET    4   4 1 SER A  86  LEU A  90  0
+SHEET    5   5 1 ALA A 100  LEU A 105  0
+SHEET    6   6 1 PHE A 111  LYS A 120  0
+SHEET    7   7 1 TYR A 126  ASP A 134  0
+SHEET    8   8 1 GLU A 139  PHE A 140  0
+SHEET    9   9 1 TYR A 152  TRP A 155  0
+SHEET   10  10 1 LEU A 162  TYR A 166  0
+SHEET   11  11 1 ASN A 169  LYS A 173  0
+SHEET   12  12 1 PHE A 181  GLN A 182  0
+SHEET   13  13 1 ILE A 192  ASN A 194  0
+SHEET   14  14 1 LEU A 212  TRP A 214  0
+SHEET   15  15 1 PHE A 220  ASN A 227  0
+SHEET   16  16 1 VAL A 233  TYR A 238  0
+SHEET   17  17 1 ARG A 246  PRO A 251  0
+SHEET   18  18 1 VAL A 261  ASP A 268  0
+SHEET   19  19 1 GLN A 278  GLU A 279  0
+SHEET   20  20 1 TYR A 291  THR A 300  0
+SHEET   21  21 1 ARG A 303  LYS A 310  0
+SHEET   22  22 1 VAL A 315  PHE A 323  0
+SHEET   23  23 1 TRP A 330  ASP A 331  0
+SHEET   24  24 1 GLU A 337  GLU A 341  0
+SHEET   25  25 1 VAL A 356  PHE A 357  0
+SHEET   26  26 1 TYR A 364  SER A 369  0
+SHEET   27  27 1 LYS A 375  ILE A 380  0
+SHEET   28  28 1 ILE A 388  GLN A 389  0
+SHEET   29  29 1 ALA A 397  VAL A 403  0
+SHEET   30  30 1 SER A 407  SER A 412  0
+SHEET   31  31 1 ASN A 423  SER A 428  0
+SHEET   32  32 1 LYS A 436  CYS A 438  0
+SHEET   33  33 1 TYR A 451  PHE A 455  0
+SHEET   34  34 1 TYR A 461  CYS A 466  0
+SHEET   35  35 1 ILE A 473  ASP A 478  0
+SHEET   36  36 1 GLU A 484  GLU A 489  0
+SHEET   37  37 1 LYS A 505  VAL A 513  0
+SHEET   38  38 1 ILE A 516  LEU A 524  0
+SHEET   39  39 1 TYR A 534  VAL A 540  0
+SHEET   40  40 1 VAL A 568  ASP A 573  0
+SHEET   41  41 1 ILE A 613  TRP A 623  0
+SHEET   42  42 1 CYS A 643  VAL A 647  0
+SHEET   43  43 1 ASP A 693  GLY A 699  0
+SHEET   44  44 1 GLN A 725  TYR A 729  0
+SHEET   45  45 1 ASN B  60  TRP B  61  0
+SHEET   46  46 1 GLU B  66  GLN B  70  0
+SHEET   47  47 1 ILE B  76  ASN B  80  0
+SHEET   48  48 1 SER B  86  LEU B  90  0
+SHEET   49  49 1 ASN B 102  LEU B 105  0
+SHEET   50  50 1 PHE B 111  LYS B 120  0
+SHEET   51  51 1 TYR B 126  ASP B 134  0
+SHEET   52  52 1 GLU B 139  PHE B 140  0
+SHEET   53  53 1 TYR B 152  TRP B 155  0
+SHEET   54  54 1 LEU B 162  TYR B 166  0
+SHEET   55  55 1 ASN B 169  LYS B 173  0
+SHEET   56  56 1 PHE B 181  GLN B 182  0
+SHEET   57  57 1 ILE B 192  ASN B 194  0
+SHEET   58  58 1 LEU B 212  TRP B 214  0
+SHEET   59  59 1 PHE B 220  ASN B 227  0
+SHEET   60  60 1 VAL B 233  TYR B 238  0
+SHEET   61  61 1 ARG B 246  PRO B 251  0
+SHEET   62  62 1 VAL B 261  ASP B 268  0
+SHEET   63  63 1 GLN B 278  GLU B 279  0
+SHEET   64  64 1 TYR B 291  THR B 300  0
+SHEET   65  65 1 ARG B 303  LYS B 310  0
+SHEET   66  66 1 VAL B 315  ARG B 324  0
+SHEET   67  67 1 THR B 329  ASP B 331  0
+SHEET   68  68 1 GLU B 337  GLU B 341  0
+SHEET   69  69 1 VAL B 356  PHE B 357  0
+SHEET   70  70 1 TYR B 364  SER B 369  0
+SHEET   71  71 1 LYS B 375  ILE B 380  0
+SHEET   72  72 1 ILE B 388  GLN B 389  0
+SHEET   73  73 1 ALA B 397  VAL B 403  0
+SHEET   74  74 1 SER B 407  SER B 412  0
+SHEET   75  75 1 ASN B 423  SER B 428  0
+SHEET   76  76 1 LYS B 436  CYS B 438  0
+SHEET   77  77 1 TYR B 451  PHE B 455  0
+SHEET   78  78 1 TYR B 461  CYS B 466  0
+SHEET   79  79 1 ILE B 473  ASP B 478  0
+SHEET   80  80 1 GLU B 484  GLU B 489  0
+SHEET   81  81 1 LYS B 505  VAL B 513  0
+SHEET   82  82 1 ILE B 516  LEU B 524  0
+SHEET   83  83 1 TYR B 534  VAL B 540  0
+SHEET   84  84 1 VAL B 568  ASP B 573  0
+SHEET   85  85 1 ILE B 613  TRP B 623  0
+SHEET   86  86 1 CYS B 643  VAL B 647  0
+SHEET   87  87 1 ASP B 693  GLY B 699  0
+SHEET   88  88 1 GLN B 725  TYR B 729  0
+SHEET   89  89 1 ASN C  60  TRP C  61  0
+SHEET   90  90 1 GLU C  66  GLN C  70  0
+SHEET   91  91 1 ILE C  76  ASN C  80  0
+SHEET   92  92 1 SER C  86  LEU C  90  0
+SHEET   93  93 1 ASN C 102  LEU C 105  0
+SHEET   94  94 1 PHE C 111  LYS C 120  0
+SHEET   95  95 1 TYR C 126  ASP C 134  0
+SHEET   96  96 1 GLU C 139  PHE C 140  0
+SHEET   97  97 1 TYR C 152  TRP C 155  0
+SHEET   98  98 1 LEU C 162  TYR C 166  0
+SHEET   99  99 1 ASN C 169  LYS C 173  0
+SHEET  100 100 1 PHE C 181  GLN C 182  0
+SHEET  101 101 1 ILE C 192  ASN C 194  0
+SHEET  102 102 1 LEU C 212  TRP C 214  0
+SHEET  103 103 1 PHE C 220  ASN C 227  0
+SHEET  104 104 1 VAL C 233  TYR C 238  0
+SHEET  105 105 1 ARG C 246  PRO C 251  0
+SHEET  106 106 1 VAL C 261  ASP C 268  0
+SHEET  107 107 1 GLN C 278  GLU C 279  0
+SHEET  108 108 1 TYR C 291  THR C 300  0
+SHEET  109 109 1 ARG C 303  LYS C 310  0
+SHEET  110 110 1 VAL C 315  PHE C 323  0
+SHEET  111 111 1 TRP C 330  ASP C 331  0
+SHEET  112 112 1 GLU C 337  GLU C 341  0
+SHEET  113 113 1 VAL C 356  PHE C 357  0
+SHEET  114 114 1 TYR C 364  SER C 369  0
+SHEET  115 115 1 LYS C 375  ILE C 380  0
+SHEET  116 116 1 ILE C 388  GLN C 389  0
+SHEET  117 117 1 ALA C 397  VAL C 403  0
+SHEET  118 118 1 SER C 407  SER C 412  0
+SHEET  119 119 1 ASN C 423  SER C 428  0
+SHEET  120 120 1 LYS C 436  CYS C 438  0
+SHEET  121 121 1 TYR C 451  PHE C 455  0
+SHEET  122 122 1 TYR C 461  CYS C 466  0
+SHEET  123 123 1 ILE C 473  ASP C 478  0
+SHEET  124 124 1 GLU C 484  GLU C 489  0
+SHEET  125 125 1 LYS C 505  VAL C 513  0
+SHEET  126 126 1 ILE C 516  LEU C 524  0
+SHEET  127 127 1 TYR C 534  VAL C 540  0
+SHEET  128 128 1 VAL C 568  ASP C 573  0
+SHEET  129 129 1 ILE C 613  TRP C 623  0
+SHEET  130 130 1 CYS C 643  VAL C 647  0
+SHEET  131 131 1 ASP C 693  GLY C 699  0
+SHEET  132 132 1 GLN C 725  TYR C 729  0
+SHEET  133 133 1 ASN D  60  TRP D  61  0
+SHEET  134 134 1 GLU D  66  GLN D  70  0
+SHEET  135 135 1 ILE D  76  ASN D  80  0
+SHEET  136 136 1 SER D  86  LEU D  90  0
+SHEET  137 137 1 ASN D 102  LEU D 105  0
+SHEET  138 138 1 PHE D 111  LYS D 120  0
+SHEET  139 139 1 TYR D 126  ASP D 134  0
+SHEET  140 140 1 GLU D 139  PHE D 140  0
+SHEET  141 141 1 TYR D 152  TRP D 155  0
+SHEET  142 142 1 LEU D 162  TYR D 166  0
+SHEET  143 143 1 ASN D 169  LYS D 173  0
+SHEET  144 144 1 PHE D 181  GLN D 182  0
+SHEET  145 145 1 ILE D 192  ASN D 194  0
+SHEET  146 146 1 LEU D 212  TRP D 214  0
+SHEET  147 147 1 PHE D 220  ASN D 227  0
+SHEET  148 148 1 VAL D 233  TYR D 238  0
+SHEET  149 149 1 ARG D 246  PRO D 251  0
+SHEET  150 150 1 VAL D 261  ASP D 268  0
+SHEET  151 151 1 GLN D 278  GLU D 279  0
+SHEET  152 152 1 TYR D 291  THR D 300  0
+SHEET  153 153 1 ARG D 303  LYS D 310  0
+SHEET  154 154 1 VAL D 315  ARG D 324  0
+SHEET  155 155 1 THR D 329  ASP D 331  0
+SHEET  156 156 1 GLU D 337  GLU D 341  0
+SHEET  157 157 1 VAL D 356  PHE D 357  0
+SHEET  158 158 1 TYR D 364  SER D 369  0
+SHEET  159 159 1 LYS D 375  ILE D 380  0
+SHEET  160 160 1 ILE D 388  GLN D 389  0
+SHEET  161 161 1 ALA D 397  VAL D 403  0
+SHEET  162 162 1 SER D 407  SER D 412  0
+SHEET  163 163 1 ASN D 423  SER D 428  0
+SHEET  164 164 1 LYS D 436  CYS D 438  0
+SHEET  165 165 1 TYR D 451  PHE D 455  0
+SHEET  166 166 1 TYR D 461  CYS D 466  0
+SHEET  167 167 1 ILE D 473  ASP D 478  0
+SHEET  168 168 1 GLU D 484  GLU D 489  0
+SHEET  169 169 1 LYS D 505  VAL D 513  0
+SHEET  170 170 1 ILE D 516  LEU D 524  0
+SHEET  171 171 1 TYR D 534  VAL D 540  0
+SHEET  172 172 1 VAL D 568  ASP D 573  0
+SHEET  173 173 1 ILE D 613  TRP D 623  0
+SHEET  174 174 1 CYS D 643  VAL D 647  0
+SHEET  175 175 1 ASP D 693  GLY D 699  0
+SHEET  176 176 1 GLN D 725  TYR D 729  0
+SSBOND   1 CYS A  321    CYS A  332                          1555   1555  2.05  
+SSBOND   2 CYS A  438    CYS A  441                          1555   1555  2.04  
+SSBOND   3 CYS A  448    CYS A  466                          1555   1555  2.04  
+SSBOND   4 CYS A  643    CYS A  755                          1555   1555  2.05  
+SSBOND   5 CYS B  321    CYS B  332                          1555   1555  2.04  
+SSBOND   6 CYS B  438    CYS B  441                          1555   1555  2.04  
+SSBOND   7 CYS B  448    CYS B  466                          1555   1555  2.03  
+SSBOND   8 CYS B  643    CYS B  755                          1555   1555  2.04  
+SSBOND   9 CYS C  438    CYS C  441                          1555   1555  2.04  
+SSBOND  10 CYS C  448    CYS C  466                          1555   1555  2.05  
+SSBOND  11 CYS C  643    CYS C  755                          1555   1555  2.04  
+SSBOND  12 CYS D  438    CYS D  441                          1555   1555  2.04  
+SSBOND  13 CYS D  448    CYS D  466                          1555   1555  2.03  
+SSBOND  14 CYS D  643    CYS D  755                          1555   1555  2.04  
+LINK         ND2 ASN A  49                 C1  NAG E   1     1555   1555  1.43  
+LINK         ND2 ASN A 227                 C1  NAG A 803     1555   1555  1.43  
+LINK         ND2 ASN A 314                 C1  NAG A 804     1555   1555  1.44  
+LINK         ND2 ASN A 679                 C1  NAG A 805     1555   1555  1.42  
+LINK         ND2 ASN B  49                 C1  NAG F   1     1555   1555  1.43  
+LINK         ND2 ASN B  92                 C1  NAG B 804     1555   1555  1.44  
+LINK         ND2 ASN B 227                 C1  NAG G   1     1555   1555  1.43  
+LINK         ND2 ASN B 314                 C1  NAG H   1     1555   1555  1.43  
+LINK         ND2 ASN C  49                 C1  NAG I   1     1555   1555  1.43  
+LINK         ND2 ASN C 227                 C1  NAG J   1     1555   1555  1.43  
+LINK         ND2 ASN C 314                 C1  NAG C 805     1555   1555  1.44  
+LINK         ND2 ASN D  49                 C1  NAG D 801     1555   1555  1.44  
+LINK         ND2 ASN D  92                 C1  NAG K   1     1555   1555  1.43  
+LINK         ND2 ASN D 227                 C1  NAG L   1     1555   1555  1.43  
+LINK         ND2 ASN D 314                 C1  NAG M   1     1555   1555  1.43  
+LINK         O4  NAG E   1                 C1  NAG E   2     1555   1555  1.43  
+LINK         O4  NAG F   1                 C1  NAG F   2     1555   1555  1.42  
+LINK         O4  NAG F   2                 C1  BMA F   3     1555   1555  1.43  
+LINK         O4  NAG G   1                 C1  NAG G   2     1555   1555  1.43  
+LINK         O4  NAG H   1                 C1  NAG H   2     1555   1555  1.45  
+LINK         O4  NAG I   1                 C1  NAG I   2     1555   1555  1.43  
+LINK         O4  NAG J   1                 C1  NAG J   2     1555   1555  1.42  
+LINK         O6  NAG K   1                 C1  FUC K   2     1555   1555  1.42  
+LINK         O6  NAG L   1                 C1  FUC L   2     1555   1555  1.41  
+LINK         O6  NAG M   1                 C1  FUC M   2     1555   1555  1.42  
+CISPEP   1 ARG A  148    PRO A  149          0        -1.43                     
+CISPEP   2 GLY A  468    PRO A  469          0        -0.07                     
+CISPEP   3 ARG B  148    PRO B  149          0         0.33                     
+CISPEP   4 GLY B  468    PRO B  469          0        -0.03                     
+CISPEP   5 ARG C  148    PRO C  149          0        -2.31                     
+CISPEP   6 GLY C  468    PRO C  469          0         0.11                     
+CISPEP   7 ARG D  148    PRO D  149          0        -2.60                     
+CISPEP   8 GLY D  468    PRO D  469          0        -0.02                     
+CRYST1   67.586  253.604  115.247  90.00  89.76  90.00 P 1 21 1      8          
+ORIGX1      1.000000  0.000000  0.000000        0.00000                         
+ORIGX2      0.000000  1.000000  0.000000        0.00000                         
+ORIGX3      0.000000  0.000000  1.000000        0.00000                         
+SCALE1      0.014796  0.000000 -0.000062        0.00000                         
+SCALE2      0.000000  0.003943  0.000000        0.00000                         
+SCALE3      0.000000  0.000000  0.008677        0.00000                         
+TER   26079      NAG A 805
+HETATM26080  C1  356 A 806      43.720 -72.598  85.714  1.00 48.63           C
+ANISOU26080  C1  356 A 806     7162   7431   3883   -416   2521   -155       C
+HETATM26081  N2  356 A 806      44.684 -71.597  85.751  1.00 48.59           N
+ANISOU26081  N2  356 A 806     7127   7426   3907   -404   2476   -155       N
+HETATM26082  C3  356 A 806      42.974 -72.415  86.840  1.00 48.30           C
+ANISOU26082  C3  356 A 806     7085   7394   3873   -386   2537   -212       C
+HETATM26083  C4  356 A 806      43.451 -73.639  84.777  1.00 48.81           C
+ANISOU26083  C4  356 A 806     7241   7449   3858   -448   2547   -109       C
+HETATM26084  C5  356 A 806      44.440 -70.900  86.912  1.00 48.18           C
+ANISOU26084  C5  356 A 806     7027   7381   3900   -368   2465   -216       C
+HETATM26085  C6  356 A 806      45.825 -71.349  84.850  1.00 48.78           C
+ANISOU26085  C6  356 A 806     7171   7447   3917   -420   2451   -102       C
+HETATM26086  N7  356 A 806      43.405 -71.368  87.601  1.00 48.23           N
+ANISOU26086  N7  356 A 806     7030   7389   3907   -354   2502   -250       N
+HETATM26087  N8  356 A 806      41.915 -73.232  87.144  1.00 48.04           N
+ANISOU26087  N8  356 A 806     7064   7357   3831   -387   2585   -227       N
+HETATM26088  N9  356 A 806      42.349 -74.443  85.150  1.00 48.53           N
+ANISOU26088  N9  356 A 806     7212   7410   3817   -450   2591   -131       N
+HETATM26089  O10 356 A 806      44.077 -73.863  83.745  1.00 49.10           O
+ANISOU26089  O10 356 A 806     7316   7480   3860   -470   2535    -54       O
+HETATM26090  N11 356 A 806      45.186 -69.787  87.288  1.00 47.53           N
+ANISOU26090  N11 356 A 806     6901   7297   3863   -347   2417   -236       N
+HETATM26091  C12 356 A 806      45.463 -70.895  83.500  1.00 49.20           C
+ANISOU26091  C12 356 A 806     7222   7455   4017   -465   2400    -57       C
+HETATM26092  C13 356 A 806      41.579 -74.284  86.305  1.00 48.35           C
+ANISOU26092  C13 356 A 806     7151   7389   3830   -421   2614   -188       C
+HETATM26093  C14 356 A 806      41.107 -73.022  88.347  1.00 47.83           C
+ANISOU26093  C14 356 A 806     7001   7330   3841   -350   2607   -284       C
+HETATM26094  C15 356 A 806      41.983 -75.547  84.243  1.00 48.35           C
+ANISOU26094  C15 356 A 806     7244   7378   3749   -482   2616    -90       C
+HETATM26095  C16 356 A 806      45.259 -68.659  86.350  1.00 46.86           C
+ANISOU26095  C16 356 A 806     6776   7171   3858   -384   2343   -213       C
+HETATM26096  C17 356 A 806      45.082 -69.352  88.689  1.00 47.28           C
+ANISOU26096  C17 356 A 806     6837   7282   3846   -291   2421   -302       C
+HETATM26097  C18 356 A 806      45.172 -70.530  82.425  1.00 49.32           C
+ANISOU26097  C18 356 A 806     7238   7433   4069   -497   2360    -23       C
+HETATM26098  O19 356 A 806      40.639 -75.014  86.569  1.00 48.54           O
+ANISOU26098  O19 356 A 806     7182   7407   3854   -423   2657   -201       O
+HETATM26099  C20 356 A 806      40.515 -75.686  83.929  1.00 48.22           C
+ANISOU26099  C20 356 A 806     7207   7322   3792   -511   2605   -103       C
+HETATM26100  C21 356 A 806      44.021 -67.776  86.478  1.00 46.26           C
+ANISOU26100  C21 356 A 806     6646   7064   3865   -393   2302   -250       C
+HETATM26101  C22 356 A 806      43.870 -68.445  88.885  1.00 46.96           C
+ANISOU26101  C22 356 A 806     6741   7210   3890   -296   2380   -338       C
+HETATM26102  C23 356 A 806      44.804 -70.065  81.098  1.00 49.20           C
+ANISOU26102  C23 356 A 806     7226   7371   4097   -531   2310     19       C
+HETATM26103  N24 356 A 806      40.048 -76.944  83.838  1.00 48.35           N
+ANISOU26103  N24 356 A 806     7267   7343   3763   -519   2660    -92       N
+HETATM26104  N25 356 A 806      39.812 -74.547  83.785  1.00 47.95           N
+ANISOU26104  N25 356 A 806     7114   7252   3853   -526   2541   -125       N
+HETATM26105  C26 356 A 806      43.898 -67.272  87.903  1.00 46.62           C
+ANISOU26105  C26 356 A 806     6656   7128   3931   -340   2301   -315       C
+HETATM26106  N27 356 A 806      44.111 -66.621  85.538  1.00 45.68           N
+ANISOU26106  N27 356 A 806     6537   6951   3870   -427   2230   -228       N
+HETATM26107  C28 356 A 806      38.713 -77.058  83.562  1.00 48.09           C
+ANISOU26107  C28 356 A 806     7209   7270   3793   -546   2646   -106       C
+HETATM26108  C29 356 A 806      38.517 -74.659  83.519  1.00 47.65           C
+ANISOU26108  C29 356 A 806     7054   7178   3871   -551   2529   -139       C
+HETATM26109  C30 356 A 806      37.885 -75.927  83.388  1.00 47.85           C
+ANISOU26109  C30 356 A 806     7116   7200   3864   -563   2580   -131       C
+HETATM26110  C31 356 A 806      38.146 -78.348  83.437  1.00 47.98           C
+ANISOU26110  C31 356 A 806     7233   7252   3744   -556   2700    -97       C
+HETATM26111  C32 356 A 806      37.743 -73.384  83.352  1.00 47.36           C
+ANISOU26111  C32 356 A 806     6954   7104   3937   -567   2458   -164       C
+HETATM26112  C33 356 A 806      36.512 -76.120  83.108  1.00 47.80           C
+ANISOU26112  C33 356 A 806     7086   7153   3924   -589   2569   -147       C
+HETATM26113  C34 356 A 806      36.813 -78.492  83.160  1.00 47.92           C
+ANISOU26113  C34 356 A 806     7198   7203   3808   -583   2686   -113       C
+HETATM26114  C35 356 A 806      35.997 -77.380  83.000  1.00 47.92           C
+ANISOU26114  C35 356 A 806     7134   7163   3908   -599   2620   -138       C
+CONECT26080260822608126083
+CONECT260912608526097
+CONECT26092260872608826098
+CONECT2609326087
+CONECT260942609926088
+CONECT260952609026100
+CONECT260962609026101
+CONECT260972610226091
+CONECT26099261032610426094
+CONECT26100260952610526106
+CONECT261012609626105
+CONECT2610226097
+CONECT261052610026101
+CONECT26107261032611026109
+CONECT26108261042611126109
+CONECT26082260862608726080
+CONECT26109261082611226107
+CONECT261102611326107
+CONECT2611126108
+CONECT261122611426109
+CONECT261132611026114
+CONECT261142611326112
+CONECT26083260882608026089
+CONECT26084260862608126090
+CONECT260852609126081
+CONECT26090260952609626084
+CONECT26081260852608026084
+CONECT261032609926107
+CONECT261042609926108
+CONECT2610626100
+CONECT260862608226084
+CONECT26087260822609226093
+CONECT26088260942609226083
+CONECT2608926083
+CONECT2609826092
+END
